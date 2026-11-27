@@ -6,231 +6,19 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="theme-color" content="#f3efe7">
   <title>十二月旅行手冊｜一起出發</title>
-  <script src="./trips.js?v=dec12-crowd-note" defer></script>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;900&amp;display=swap">
-  <style>
-    :root { --item-dot-size:14px; --paper:#f3efe7; --wood:#ac9973; --ink:#141311; --moss:#12744d; --clay:#155880; --line:#aaa599; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.75 'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif; }
-    main,header,footer { width:min(calc(100% - 36px),760px); margin:auto; }
-    header,footer,.section-head { display:flex; align-items:center; justify-content:space-between; gap:12px; }
-    header,footer { padding:17px 0; border-bottom:1px solid var(--line); font-size:14px; }
-    footer { border-top:1px solid var(--line); margin-top:42px; }
-    .en,.folio { font:400 12px/1.5 'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif; letter-spacing:.12em; color:var(--moss); }
-    .cover { position:relative; isolation:isolate; overflow:hidden; margin:22px 0; padding:24px; background:#eae0ce; border-left:6px solid var(--wood); }
-    .cover svg { position:absolute; right:0; bottom:0; width:46%; height:100%; z-index:-1; }
-    h1,h2,h3 { font-family:inherit; font-weight:600; }
-    h1 { font-size:clamp(32px,6vw,50px); line-height:1.3; letter-spacing:.07em; margin:20px 0 12px; }
-    h2 { font-size:25px; margin:0; } h3 { font-size:19px; margin:0; }
-    .dates { color:var(--clay); letter-spacing:.05em; }
-    section { margin:34px 0; scroll-margin-top:16px; }
-    .section-head { padding-bottom:10px; border-bottom:2px solid var(--moss); }
-    .flights,nav,.day-grid { display:grid; gap:10px; }
-    .flights { margin-top:14px; gap:16px; }
-    .ticket { --accent:var(--clay); overflow:hidden; border:1px solid var(--line); border-bottom:4px solid var(--accent); border-radius:12px; background:#fdfefd; line-height:1.4; }
-    .ticket.return { --accent:var(--moss); }
-    .pass-band,.pass-body { display:grid; grid-template-columns:minmax(0,1fr) clamp(74px,22%,145px); }
-    .pass-band { background:var(--accent); color:white; align-items:center; }
-    .pass-band h3 { padding:6px 10px; font-size:17px; } .pass-band time { font-size:13px; margin-left:4px; font-weight:400; }
-    .pass-band span { text-align:center; font-size:10px; letter-spacing:.1em; }
-    .route { display:grid; grid-template-columns:1fr auto 1fr; align-items:start; gap:4px; padding:12px clamp(8px,2vw,18px); }
-    .stop { display:grid; gap:2px; } .stop small,.stub small { font-size:12px; color:var(--accent); }
-    .stop .code { font-size:clamp(22px,5vw,32px); line-height:1.1; } .airport,.terminal { font-size:13px; }
-    .stop time { margin-top:5px; font-size:clamp(22px,5vw,30px); color:var(--ink); } .route-arrow { margin-top:19px; color:var(--accent); }
-    .stub { display:flex; flex-direction:column; justify-content:center; gap:4px; padding:8px; border-left:2px dashed var(--line); background:#edf3f2; font-size:13px; }
-    .stub .number { font-size:clamp(18px,4vw,27px); color:var(--accent); } .stub::after { content:''; width:min(100%,85px); height:13px; margin-top:8px; opacity:.5; background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px); }
-    p { margin:8px 0; }
-    nav { grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:12px; }
-    nav a,.day-grid button { background:#edf3f1; border:1px solid var(--line); padding:10px 4px; text-align:center; font:inherit; color:var(--ink); border-radius:3px; }
-     .day-grid button { font-weight:600; }
-    a { color:var(--moss); text-underline-offset:4px; } nav a { text-decoration:none; } :focus-visible { outline:3px solid var(--clay); outline-offset:2px; }
-    .checks label,summary { display:flex; align-items:center; gap:10px; min-height:48px; padding:8px 0; cursor:pointer; border-bottom:1px solid var(--line); }
-    input { width:19px;height:19px;accent-color:var(--moss); } input:checked + span { text-decoration:line-through; color:#676d63; }
-    details { margin-top:8px; } summary { display:list-item; color:var(--moss); }
-    .hint { font-size:14px;color:#536865; } .day-grid { grid-template-columns:repeat(4,minmax(0,1fr)); margin:15px 0; }
-    .day-grid button { cursor:pointer; min-height:48px; } .day-grid button[aria-pressed="true"] { background:var(--moss); color:white; }
-    .sheet { padding:18px; border-left:4px solid var(--wood); background:#fff; }
-    footer a { padding:10px 0; } @media(max-width:420px){ nav a {font-size:15px;} .cover { padding:18px; } }
-    body::before,body::after { content:''; display:block; height:10px; background:linear-gradient(55deg,#ef498c 50%,#137d53 50%); }
-    body::after { background:linear-gradient(55deg,#ffc324 50%,#12618f 50%); }
-    header,.en,.folio { font-weight:900; color:var(--ink); }
-    h1,h2,h3 { font-family:inherit; font-weight:900; letter-spacing:-.045em; }
-    .cover { text-align:center; background:var(--paper); border:2px solid; padding:18px 0 28px; box-shadow:4px 4px var(--ink); }
-    .kicker,.folio { display:inline-block; background:#ffc324; color:#141311; border:2px solid; border-radius:30px; padding:3px 12px; font-size:12px; font-weight:900; }
-    .dates { font:900 clamp(35px,9vw,66px)/1.35 Arial,sans-serif; color:var(--ink); letter-spacing:-.06em; } .dates small { font-size:.32em; vertical-align:middle; }
-    .poster-strip { display:grid; grid-template-columns:1fr 1.2fr 1fr; border-block:2px solid; overflow:hidden; }
-    .poster-strip svg { position:static; z-index:auto; display:block; width:100%; height:clamp(72px,calc(12vw + 20px),108px); }
-    .poster-strip svg:nth-child(2) { border-inline:2px solid; }
-    .cover h1 { position:relative; display:table; margin:-7px auto 0; background:#fff; padding:4px 14px; border:3px solid; border-radius:30px; box-shadow:2px 3px var(--ink); transform:rotate(-2deg); font-size:clamp(20px,6.8vw,52px); }
-    .cover .day-count { font:900 1.1em/1 Arial,sans-serif; color:#ff6547; -webkit-text-stroke:1.5px #141311; }
-    .section-head,html[data-page] .section-head { border-bottom:3px solid; background:transparent; padding:5px 0 9px; } h2 { font-size:clamp(26px,5vw,36px); }
-    .ticket,.sheet,nav a,.day-grid button { border:2px solid var(--ink); background:white; border-radius:4px; }
-    .ticket { border-radius:10px; } .pass-band { border-bottom:2px solid var(--ink); } .stop .code,.stop time,.stub .number { font-weight:900; } .stub { background:#fff3ca; }
-    nav { counter-reset:chapter; } nav a { text-align:left; padding:8px; font-weight:900; box-shadow:2px 3px var(--ink); } nav a::before { display:block; counter-increment:chapter; content:'0' counter(chapter); font:italic 900 20px Arial,sans-serif; }
-    nav a:nth-child(1) { background:#ffc324; } nav a:nth-child(2) { background:#ffacc8; } nav a:nth-child(3) { background:#b4dbe8; }
-    .sheet { margin-top:16px; border-top:6px solid var(--moss); } summary { font-weight:600; } .day-grid button[aria-pressed=true] { background:#fff3ca; color:var(--ink); }
-    .prepare-grid button { padding-inline:8px; }
-    .packing-panel .hint { margin:0 0 12px; }
-    .packing-card { --packing-accent:#137d53; border:2px solid var(--ink); border-radius:4px; background:white; }
-    .packing-card + .packing-card { margin-top:16px; }
-    .packing-card-checked { --packing-accent:#12618f; }
-    .packing-card h3 { margin:0; padding:9px 12px; text-align:center; color:white; background:var(--packing-accent); border-bottom:2px solid var(--ink); }
-    .packing-card .checks { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
-    .packing-card .checks label { min-width:0; padding-inline:12px; border-bottom:0; overflow-wrap:anywhere; }
-    @media(min-width:601px) {
-      .packing-card .checks label:nth-child(n+4) { border-top:1px solid var(--line); }
-    }
-    @media(max-width:600px) {
-      .packing-card .checks { grid-template-columns:repeat(2,minmax(0,1fr)); }
-      .packing-card .checks label:nth-child(n+3) { border-top:1px solid var(--line); }
-    }
-    .packing-card input[type="checkbox"] { flex-shrink:0; accent-color:var(--packing-accent); }
-    #prepare-entry { margin-top:16px; }
-    #prepare-entry[hidden] { display:none; }
-    .entry-columns { display:grid; gap:14px; align-items:start; margin-top:10px; }
-    .entry-card { min-width:0; padding:14px 12px; margin:0; font-size:15px; }
-    .entry-card-heading { display:flex; align-items:baseline; flex-wrap:wrap; justify-content:space-between; column-gap:8px; }
-    .entry-card-heading h4 { margin:0; font-size:18px; font-weight:800; }
-    .entry-card-heading span { color:#595348; font-size:12px; white-space:nowrap; }
-    .entry-steps { margin:6px 0 0; padding:0; list-style:none; }
-    .entry-step { display:grid; grid-template-columns:22px minmax(0,1fr); gap:7px; padding:10px 0; }
-    .entry-step + .entry-step { border-top:1px solid #dfdbd2; }
-    .entry-step:last-child { padding-bottom:0; }
-    .entry-number { display:grid; place-items:center; width:22px; height:22px; margin-top:2px; border-radius:50%; background:var(--moss); color:white; font-size:13px; font-weight:700; }
-    .entry-step h5 { margin:0; font:inherit; font-weight:700; }
-    .entry-step p { margin:4px 0 0; }
-    .entry-step a { display:inline-flex; align-items:center; min-height:44px; font-weight:600; }
-    #entry-step-four { scroll-margin-top:76px; }
-    #entry-step-four:focus { background:#fff3ca; }
-    .entry-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; margin:8px 0 0; }
-    .entry-fields > div { min-width:0; padding:5px 8px; border-radius:3px; background:var(--paper); overflow-wrap:anywhere; }
-    .entry-fields .entry-field-wide { grid-column:1/-1; }
-    .entry-fields dt { color:#595348; font-size:12px; }
-    .entry-fields dd { margin:0; }
-    .entry-procedures { margin:4px 0 0; padding-inline-start:1.2em; }
-    .entry-screenshot { display:block; width:auto; height:auto; max-width:min(calc(100% - 16px),340px); margin:8px 0; object-fit:contain; outline:1px solid #d8d5cf; }
-    .entry-qr { padding-inline:.12em; color:inherit; font-weight:700; background:linear-gradient(transparent 45%,#ffc324 45% 92%,transparent 92%); }
-    .prepare-check-break { display:none; }
-    @media(max-width:600px) { .prepare-check-break { display:initial; } }
-    @media(max-width:600px) { .day-grid.prepare-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-    main > section, footer { display:none; }
-    html[data-page] #front-page { display:none; }
-    html[data-page] footer { display:flex; }
-    html[data-page="prepare"] #prepare,
-    html[data-page="stay"] #stay,
-    html[data-page="trips"] #trips { display:block; }
-    html { scroll-padding-top:70px; }
-    .mast { position:sticky; top:0; z-index:20; width:100%; padding:0; background:var(--paper); }
-    .mast-row { position:relative; width:min(calc(100% - 36px),760px); margin:auto; min-height:56px; display:flex; align-items:center; justify-content:space-between; }
-    .brand { display:flex; gap:10px; align-items:center; text-decoration:none; color:var(--ink); font:900 13px/1.3 Arial,sans-serif; letter-spacing:.1em; }
-    .brand b { display:grid; place-items:center; width:34px; height:34px; border-radius:50%; background:var(--ink); color:white; }
-    .brand small { display:block; margin-top:3px; font:400 11px/1.3 sans-serif; }
-    .menu { margin:0; } .menu summary { list-style:none; display:grid; place-items:center; width:44px; height:44px; min-height:44px; padding:0; border:0; color:var(--ink); font:22px/1 sans-serif; }
-    .menu summary::-webkit-details-marker { display:none; }
-    .menu nav { position:absolute; top:100%; right:0; width:min(250px,100%); max-height:calc(100vh - 74px); overflow:auto; grid-template-columns:1fr; margin:0; padding:10px; background:var(--paper); border:2px solid; box-shadow:3px 3px var(--ink); }
-    .menu nav a { min-height:44px; display:flex; align-items:center; gap:10px; padding:5px 12px; }
-    .menu nav a::before { content:'→'; } .menu nav a:first-child { background:white; }
-    .menu nav a[href="?page=trips"] { background:#bfe5bd; }
-    .travel-notes { list-style:none; padding:0; margin:14px 0 0; }
-    .travel-notes li { display:flex; align-items:flex-start; gap:12px; padding:12px 0; border-bottom:1px solid var(--line); }
-    .note-dot { box-sizing:border-box; flex:0 0 var(--item-dot-size); width:var(--item-dot-size); height:var(--item-dot-size); margin-top:7px; border:2px solid var(--ink); border-radius:50%; }
-    .hotel-link { display:inline-block; max-width:100%; min-height:44px; margin:12px 0 8px; padding:8px 14px; background:#ffc324; border:2px solid var(--ink); border-radius:4px; box-shadow:2px 3px var(--ink); color:var(--ink); font-weight:600; text-decoration:none; overflow-wrap:anywhere; }
-    /* 各分頁新增分行項目請使用 item-list 容器與 p 文字列。圓點統一採首頁尺寸（含邊框 14px），依黃、粉、綠、藍循環。 */
-    .item-list p { overflow-wrap:anywhere; position:relative; padding-left:26px; }
-    .item-list p::before { content:''; position:absolute; left:0; top:7px; box-sizing:border-box; width:var(--item-dot-size); height:var(--item-dot-size); border:2px solid var(--ink); border-radius:50%; background:#ffc324; }
-    .item-list p:nth-of-type(4n+2)::before { background:#ef498c; }
-    .item-list p:nth-of-type(4n+3)::before { background:#137d53; }
-    .item-list p:nth-of-type(4n)::before { background:#12618f; }
-    .item-list p a { color:var(--ink); }
-    #stay .item-list p a:hover { font-weight:600; }
-    .hotel-gallery { display:grid; grid-auto-flow:column; grid-auto-columns:calc((100% - 20px)/3); gap:10px; margin-top:18px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; overscroll-behavior-x:contain; }
-    .hotel-gallery::-webkit-scrollbar { display:none; }
-    .hotel-photo { display:block; min-width:0; padding:0; border:0; background:transparent; cursor:zoom-in; scroll-snap-align:start; border-radius:4px; }
-    .hotel-photo:focus-visible { outline-offset:-4px; }
-    .hotel-gallery img { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:cover; border:2px solid var(--ink); border-radius:4px; }
-    .gallery-controls { display:flex; justify-content:center; align-items:center; gap:14px; margin-top:10px; }
-    .gallery-controls button,.photo-close { min-width:44px; min-height:44px; border:2px solid var(--ink); border-radius:4px; background:#ffc324; color:var(--ink); font:600 20px/1 sans-serif; cursor:pointer; }
-    .gallery-controls button:disabled { opacity:.35; cursor:default; }
-    .gallery-count { font-size:13px; }
-    .photo-dialog { position:fixed; inset:0; width:100%; height:100%; max-width:none; max-height:none; margin:0; border:0; padding:0; background:transparent; overflow:hidden; }
-    .photo-dialog::backdrop { background:rgba(20,19,17,.52); }
-    .photo-dialog[open] { display:grid; place-items:center; }
-    .photo-preview { position:relative; padding:8px; background:var(--paper); border:2px solid var(--ink); border-radius:6px; max-width:90vw; }
-    .photo-preview img { display:block; width:auto; height:auto; max-width:min(780px,82vw); max-height:70vh; max-height:70dvh; object-fit:contain; }
-    .photo-close { position:absolute; right:-12px; top:-20px; border-radius:50%; }
-    body:has(.photo-dialog[open]) { overflow:hidden; }
-    @media(max-width:600px) { .hotel-gallery { grid-auto-columns:100%; } .photo-preview img { max-width:82vw; max-height:68dvh; } }
-
-    .sheet.grouped-day .trip-group { margin-top:24px; padding:0; border:0; background:transparent; }
-    .sheet.grouped-day .trip-group + .trip-group { padding-top:24px; border-top:1px dashed #d4d4d4; border-radius:0; }
-    .trip-timeline { list-style:none; margin:24px 0 0; padding:0; }
-    .trip-timeline li { position:relative; display:grid; grid-template-columns:60px minmax(0,1fr); gap:40px; padding-bottom:26px; }
-    .trip-timeline li::before { content:''; position:absolute; left:74px; top:14px; bottom:-14px; width:3px; background:#137d53; }
-    .trip-timeline li::after { content:''; position:absolute; left:68.5px; top:7px; box-sizing:border-box; width:var(--item-dot-size); height:var(--item-dot-size); border:2px solid var(--ink); border-radius:50%; background:#137d53; }
-    .trip-timeline li:last-child { padding-bottom:0; }
-    .trip-timeline li:last-child::before { display:none; }
-    .trip-timeline time { font-weight:600; font-variant-numeric:tabular-nums; }
-    .trip-timeline .timeline-time-highlight { align-self:start; justify-self:start; padding:0 .25em; background:#d92312; color:#fff; }
-    .trip-timeline .time-emphasis { color:#12618f; font-weight:600; }
-    .timeline-content { min-width:0; overflow-wrap:anywhere; }
-    .trip-timeline > li > .timeline-content { grid-column:2; }
-    .timeline-content .transit-note { display:grid; grid-template-columns:minmax(0,1fr); }
-    .transit-line { display:grid; grid-template-columns:1.5em minmax(0,1fr); }
-    .transit-line-badge { display:inline-block; padding:0 .25em; background:#d92312; color:#fff; line-height:1.35; white-space:nowrap; }
-    .transit-line-badge[data-color="brown"] { background:#80512a; }
-    .transit-line-badge[data-color="blue"] { background:#263a85; }
-    .transit-line-badge[data-color="purple"] { background:#68439a; }
-    .transit-line-badge[data-color="green"] { background:#477c2b; }
-    .transit-line-badge[data-color="black"] { background:var(--ink); }
-    .transit-badge-group { white-space:nowrap; }
-    .transit-follow-up { grid-column:1 / -1; padding-left:1.75em; }
-    .transit-route, .transit-note-stacked .transit-follow-up { padding-left:1.5em; }
-    .transit-route { word-break:keep-all; overflow-wrap:normal; }
-    @media(min-width:601px) {
-      .timeline-content .transit-note:has(.transit-route):not(.transit-note-stacked) { grid-template-columns:minmax(7em,max-content) minmax(0,1fr); column-gap:.75em; }
-      .transit-note:not(.transit-note-stacked) .transit-route { padding-left:0; }
-    }
-    .timeline-content a,.trip-reminders a { font-weight:600; }
-    .timeline-content .trip-photos { min-width:0; max-width:100%; }
-    .trip-photos .gallery-controls { display:none; }
-    .trip-photos.photo-carousel { position:relative; width:calc((100% - 20px)/3); margin-top:18px; }
-    @media(max-width:600px) { .trip-photos.photo-carousel { width:100%; } }
-    .photo-carousel .hotel-gallery { grid-auto-columns:100%; margin-top:0; }
-    .photo-carousel .gallery-controls { display:contents; }
-    .photo-carousel .gallery-controls button { position:absolute; top:50%; transform:translateY(-50%); width:44px; height:44px; padding:0; border:0; border-radius:50%; background:transparent; color:var(--ink); font:600 24px/1 sans-serif; isolation:isolate; }
-    .photo-carousel .gallery-controls button::before { content:''; position:absolute; inset:5px; z-index:-1; border-radius:50%; background:rgba(255,255,255,.68); box-shadow:0 1px 5px rgba(0,0,0,.15); pointer-events:none; }
-    .photo-carousel .gallery-controls button:focus-visible { outline-offset:-4px; }
-    .photo-carousel .gallery-controls button:first-child { left:8px; }
-    .photo-carousel .gallery-controls button:last-child { right:8px; }
-    .photo-carousel .gallery-count { display:none; }
-
-    .trip-reminders { margin-top:24px; }
-    .trip-reminders li { border-bottom:0; }
-    .trip-reminders .note-dot { background:#ef498c; }
-    .day-subtitle { display:inline-block; margin-inline-start:1em; }
-    .text-link { border:0; padding:8px 0; margin:-8px 0; min-height:44px; background:transparent; color:var(--moss); font-family:inherit; line-height:1.75; font-size:inherit; font-weight:600; cursor:pointer; text-decoration:underline; text-underline-offset:4px; }
-    .schedule-dialog { position:fixed; inset:auto 0 0; width:min(calc(100% - 32px),560px); max-width:none; max-height:75dvh; margin:0 auto max(16px,env(safe-area-inset-bottom)); padding:20px; border:2px solid var(--ink); border-top:6px solid #ef498c; border-radius:12px; background:var(--paper); color:var(--ink); box-shadow:4px 5px 0 var(--ink); overflow-y:auto; }
-    .schedule-dialog::backdrop { background:rgba(20,19,17,.38); }
-    .schedule-dialog[open] { animation:schedule-rise .28s ease-out; }
-    @keyframes schedule-rise { from { transform:translateY(calc(100% + 24px)); opacity:0; } to { transform:translateY(0); opacity:1; } }
-    @media(prefers-reduced-motion:reduce) { .schedule-dialog[open] { animation:none; } }
-    body:has(.schedule-dialog[open]) { overflow:hidden; }
-    .schedule-header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
-    .schedule-close { flex:0 0 44px; min-height:44px; border:2px solid var(--ink); border-radius:4px; background:#ffc324; color:var(--ink); font:600 24px/1 sans-serif; cursor:pointer; }
-    .pass-schedule { list-style:none; padding:0; margin:14px 0 0; }
-    .pass-schedule li { display:grid; grid-template-columns:7.5em minmax(0,1fr); gap:12px; padding:10px 0; }
-    .pass-schedule li.untimed { grid-template-columns:1fr; }
-    .pass-schedule strong { font-weight:600; }
-
-    .timeline-content p { margin:0 0 6px; }
-    .timeline-content p:last-child { margin-bottom:0; }
-    .timeline-content .trip-photos + p { margin-top:12px; }
-    .trip-timeline strong { font-weight:600; }
-    .trip-timeline strong,.trip-reminders .reminder-highlight,.packing-highlight { padding:0 .12em; background:linear-gradient(transparent 45%,var(--marker-color,#ffc324) 45%,var(--marker-color,#ffc324) 92%,transparent 92%); box-decoration-break:clone; -webkit-box-decoration-break:clone; }
-    .trip-reminders .reminder-highlight { --marker-color:#ef498c; }
-    @media(max-width:420px) { .trip-timeline li { grid-template-columns:50px minmax(0,1fr); gap:40px; } .trip-timeline li::before { left:64px; } .trip-timeline li::after { left:58.5px; } }
-  </style>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+  <script src="./days/12-05.js" defer></script>
+  <script src="./days/12-06.js" defer></script>
+  <script src="./days/12-07.js" defer></script>
+  <script src="./days/12-08.js" defer></script>
+  <script src="./days/12-09.js" defer></script>
+  <script src="./days/12-10.js" defer></script>
+  <script src="./days/12-11.js" defer></script>
+  <script src="./days/12-12.js" defer></script>
+  <script src="./trips.js" defer></script>
   <script>
     const pageTitles = { prepare: '行前準備', stay: '住宿資訊', trips: '行程總覽' };
     const page = new URLSearchParams(location.search).get('page') || location.hash.slice(1);
@@ -253,9 +41,9 @@
     <span class="kicker">KANSAI PRESS　｜　關西旅行特刊</span>
     <div class="dates">12.05 <small>▶▶</small> 12.12</div>
     <div class="poster-strip">
-      <svg role="img" aria-label="京都伏見稻荷千本鳥居" viewBox="0 0 200 100" preserveAspectRatio="xMidYMid slice"><defs><g id="gate"><path d="M-58 4Q0 12 58 4L55 11Q0 18 -55 11Z" fill="#25282a"/><path d="M-54 12Q0 19 54 12L52 18Q0 24 -52 18Z M-40 18h8l-2 82h-10z M32 18h8l4 82H34z M-49 30h98v6h-98z" fill="#ee5837"/></g></defs><rect width="200" height="100" fill="#2f594a"/><circle cx="157" cy="19" r="16" fill="#ffc466"/><path d="M0 65Q28 18 59 50T135 46T200 44V100H0Z" fill="#183e34"/><path d="M93 66h14l58 34H35Z" fill="#edbc80"/><use href="#gate" transform="translate(100 55) scale(0.25)"/><use href="#gate" transform="translate(100 42.760000000000005) scale(0.43)"/><use href="#gate" transform="translate(100 25.759999999999998) scale(0.68)"/><use href="#gate" transform="translate(100 4) scale(1)"/></svg>
-      <svg role="img" aria-label="大阪城天守閣" viewBox="0 0 200 100" preserveAspectRatio="xMidYMid slice"><rect width="200" height="100" fill="#f7bac3"/><circle cx="150" cy="25" r="17" fill="#ffda70"/><path d="M0 83q30-30 55-8t57-4q38-25 88-2v31H0" fill="#618e72"/><path d="M48 100l9-18h87l10 18" fill="#797169"/><g transform="translate(100 76)"><rect x="-41" y="-9" width="82" height="17" fill="#fff1cf"/><path d="M-52.480000000000004 -6Q-26.240000000000002 -10 0 -24Q26.240000000000002 -10 52.480000000000004 -6Q0 2 -52.480000000000004 -6Z" fill="#1b6259" stroke="#223932" stroke-width="1.5"/><path d="M-8 0v6m8-6v6m8-6v6" stroke="#394438" stroke-width="3"/></g><g transform="translate(100 60)"><rect x="-32" y="-9" width="64" height="17" fill="#fff1cf"/><path d="M-40.96 -6Q-20.48 -10 0 -24Q20.48 -10 40.96 -6Q0 2 -40.96 -6Z" fill="#1b6259" stroke="#223932" stroke-width="1.5"/><path d="M-8 0v6m8-6v6m8-6v6" stroke="#394438" stroke-width="3"/></g><g transform="translate(100 45)"><rect x="-22.5" y="-9" width="45" height="17" fill="#fff1cf"/><path d="M-28.8 -6Q-14.4 -10 0 -24Q14.4 -10 28.8 -6Q0 2 -28.8 -6Z" fill="#1b6259" stroke="#223932" stroke-width="1.5"/><path d="M-8 0v6m8-6v6m8-6v6" stroke="#394438" stroke-width="3"/></g><g transform="translate(100 30)"><rect x="-14" y="-9" width="28" height="17" fill="#fff1cf"/><path d="M-17.92 -6Q-8.96 -10 0 -24Q8.96 -10 17.92 -6Q0 2 -17.92 -6Z" fill="#1b6259" stroke="#223932" stroke-width="1.5"/><path d="M-8 0v6m8-6v6m8-6v6" stroke="#394438" stroke-width="3"/></g></svg>
-      <svg role="img" aria-label="京都嵐山竹林小徑" viewBox="0 0 200 100" preserveAspectRatio="xMidYMid slice"><rect width="200" height="100" fill="#b8d7aa"/><path d="M83 100q43-21 23-38 42 19 16 38" fill="#ffe4a2"/><g transform="translate(-5) rotate(10 0 95)"><path d="M0 -20V105" stroke="#497850" stroke-width="4"/><path d="M-3 12h6m-6 28h6m-6 29h6" stroke="#d5dda1" stroke-width="1.5"/><path d="M0 25q10-12 19-10-6 9-19 10m0 0q-9-2-12-12 9 3 12 12" fill="#337253"/></g><g transform="translate(12) rotate(10 0 95)"><path d="M0 -20V105" stroke="#21604c" stroke-width="5"/><path d="M-3 17h6m-6 28h6m-6 29h6" stroke="#d5dda1" stroke-width="1.5"/><path d="M0 31q10-12 19-10-6 9-19 10m0 0q-9-2-12-12 9 3 12 12" fill="#337253"/></g><g transform="translate(31) rotate(10 0 95)"><path d="M0 -20V105" stroke="#78975a" stroke-width="6"/><path d="M-3 22h6m-6 28h6m-6 29h6" stroke="#d5dda1" stroke-width="1.5"/><path d="M0 37q10-12 19-10-6 9-19 10m0 0q-9-2-12-12 9 3 12 12" fill="#337253"/></g><g transform="translate(48) rotate(10 0 95)"><path d="M0 -20V105" stroke="#497850" stroke-width="7"/><path d="M-3 27h6m-6 28h6m-6 29h6" stroke="#d5dda1" stroke-width="1.5"/><path d="M0 43q10-12 19-10-6 9-19 10m0 0q-9-2-12-12 9 3 12 12" fill="#337253"/></g><g transform="translate(60) rotate(10 0 95)"><path d="M0 -20V105" stroke="#21604c" stroke-width="4"/><path d="M-3 12h6m-6 28h6m-6 29h6" stroke="#d5dda1" stroke-width="1.5"/><path d="M0 25q10-12 19-10-6 9-19 10m0 0q-9-2-12-12 9 3 12 12" fill="#337253"/></g><g transform="translate(74) rotate(10 0 95)"><path d="M0 -20V105" stroke="#78975a" stroke-width="5"/><path d="M-3 17h6m-6 28h6m-6 29h6" stroke="#d5dda1" stroke-width="1.5"/><path d="M0 31q10-12 19-10-6 9-19 10m0 0q-9-2-12-12 9 3 12 12" fill="#337253"/></g><g transform="translate(122) rotate(-9 0 95)"><path d="M0 -20V105" stroke="#497850" stroke-width="6"/><path d="M-3 22h6m-6 28h6m-6 29h6" stroke="#d5dda1" stroke-width="1.5"/><path d="M0 37q10-12 19-10-6 9-19 10m0 0q-9-2-12-12 9 3 12 12" fill="#337253"/></g><g transform="translate(133) rotate(-9 0 95)"><path d="M0 -20V105" stroke="#21604c" stroke-width="7"/><path d="M-3 27h6m-6 28h6m-6 29h6" stroke="#d5dda1" stroke-width="1.5"/><path d="M0 43q10-12 19-10-6 9-19 10m0 0q-9-2-12-12 9 3 12 12" fill="#337253"/></g><g transform="translate(145) rotate(-9 0 95)"><path d="M0 -20V105" stroke="#78975a" stroke-width="4"/><path d="M-3 12h6m-6 28h6m-6 29h6" stroke="#d5dda1" stroke-width="1.5"/><path d="M0 25q10-12 19-10-6 9-19 10m0 0q-9-2-12-12 9 3 12 12" fill="#337253"/></g><g transform="translate(166) rotate(-9 0 95)"><path d="M0 -20V105" stroke="#497850" stroke-width="5"/><path d="M-3 17h6m-6 28h6m-6 29h6" stroke="#d5dda1" stroke-width="1.5"/><path d="M0 31q10-12 19-10-6 9-19 10m0 0q-9-2-12-12 9 3 12 12" fill="#337253"/></g><g transform="translate(182) rotate(-9 0 95)"><path d="M0 -20V105" stroke="#21604c" stroke-width="6"/><path d="M-3 22h6m-6 28h6m-6 29h6" stroke="#d5dda1" stroke-width="1.5"/><path d="M0 37q10-12 19-10-6 9-19 10m0 0q-9-2-12-12 9 3 12 12" fill="#337253"/></g><g transform="translate(198) rotate(-9 0 95)"><path d="M0 -20V105" stroke="#78975a" stroke-width="7"/><path d="M-3 27h6m-6 28h6m-6 29h6" stroke="#d5dda1" stroke-width="1.5"/><path d="M0 43q10-12 19-10-6 9-19 10m0 0q-9-2-12-12 9 3 12 12" fill="#337253"/></g></svg>
+      <img src="./assets/cover-torii.svg" alt="京都伏見稻荷千本鳥居">
+      <img src="./assets/cover-castle.svg" alt="大阪城天守閣">
+      <img src="./assets/cover-bamboo.svg" alt="京都嵐山竹林小徑">
     </div>
     <h1>京都・大阪｜冬旅<b class="day-count">8</b>日行</h1>
   </div>
@@ -295,7 +83,6 @@
       <li><span class="note-dot" style="background:#12618f" aria-hidden="true"></span><span>行動電源、相機、個人藥物 請放隨身行李</span></li>
     </ul>
   </section>
-
 </div>
   <section id="prepare"><div class="section-head"><h2>行前準備</h2><span class="folio">01 / PREPARE</span></div>
     <div class="day-grid prepare-grid" role="group" aria-label="行前準備分類">
@@ -336,11 +123,10 @@
             <li class="entry-step"><span class="entry-number" aria-hidden="true">3</span><div>
               <h5>填寫本人資料</h5>
               <p>依畫面指示讀取或輸入護照資料。</p>
-              <img class="entry-screenshot" src="./vjw-personal-details.jpg" alt="Visit Japan Web 的「本人資料」按鈕，已用紅框標示" width="329" height="289" loading="lazy">
+              <img class="entry-screenshot" src="./assets/vjw-personal-details.jpg" alt="Visit Japan Web 的「本人資料」按鈕，已用紅框標示" width="329" height="289" loading="lazy">
             </div></li>
           </ol>
         </article>
-
         <article class="sheet entry-card" aria-labelledby="entry-travel-title">
           <div class="entry-card-heading">
             <h4 id="entry-travel-title">航班與住宿</h4>
@@ -350,7 +136,7 @@
             <li class="entry-step" id="entry-step-four" tabindex="-1"><span class="entry-number" aria-hidden="true">4</span><div>
               <h5>登錄新的入境、回國預定</h5>
               <p>選「不沿用並繼續登錄」。</p>
-              <img class="entry-screenshot" src="./vjw-new-entry.jpg" alt="Visit Japan Web 的藍色「登錄新的入境、回國預定」按鈕" width="472" height="307" loading="lazy">
+              <img class="entry-screenshot" src="./assets/vjw-new-entry.jpg" alt="Visit Japan Web 的藍色「登錄新的入境、回國預定」按鈕" width="472" height="307" loading="lazy">
               <dl class="entry-fields">
                 <div><dt>旅遊名稱</dt><dd>自行填寫</dd></div>
                 <div><dt>抵達日本預定日</dt><dd><strong><time datetime="2026-12-05">2026/12/05</time></strong></dd></div>
@@ -374,7 +160,6 @@
             </div></li>
           </ol>
         </article>
-
         <article class="sheet entry-card" aria-labelledby="entry-qr-title">
           <div class="entry-card-heading">
             <h4 id="entry-qr-title">申報與 QR 碼</h4>
@@ -387,7 +172,7 @@
                 <li>檢疫（健康狀況確認）</li>
                 <li>入境審查及海關申報</li>
               </ul>
-              <img class="entry-screenshot" src="./vjw-entry-procedures.jpg" alt="Visit Japan Web 的「檢疫」和「入境審查及海關申報」選項，已用紅框標示" width="288" height="284" loading="lazy">
+              <img class="entry-screenshot" src="./assets/vjw-entry-procedures.jpg" alt="Visit Japan Web 的「檢疫」和「入境審查及海關申報」選項，已用紅框標示" width="288" height="284" loading="lazy">
             </div></li>
             <li class="entry-step"><span class="entry-number" aria-hidden="true">8</span><div>
               <h5><mark class="entry-qr">顯示 QR 碼</mark></h5>
@@ -412,7 +197,7 @@
           <label><input type="checkbox" value="pack-phone"><span>手機</span></label>
           <label><input type="checkbox" value="pack-yen-wallet"><span>日幣錢包</span></label>
           <label><input type="checkbox" value="pack-twd-wallet"><span>台幣錢包(含證件)</span></label>
-          <label><input type="checkbox" value="pack-mask"><span>口罩</span></label>
+          <label><input type="checkbox" value="pack-mask"><span>口罩(數天份)</span></label>
           <label><input type="checkbox" value="pack-water-bottle"><span>隨身水壺</span></label>
           <label><input type="checkbox" value="pack-camera"><span>相機</span></label>
           <label><input type="checkbox" value="pack-medication"><span>個人藥品</span></label>
@@ -420,6 +205,10 @@
           <label><input type="checkbox" value="pack-sunglasses"><span>墨鏡</span></label>
           <label><input type="checkbox" value="pack-shopping-bag"><span>購物袋</span></label>
           <label><input type="checkbox" value="pack-transit-card"><span>交通卡</span></label>
+          <label><input type="checkbox" value="pack-hand-cream"><span>護手霜</span></label>
+          <label><input type="checkbox" value="pack-carry-hat"><span>帽子</span></label>
+          <label><input type="checkbox" value="pack-carry-scarf"><span>圍巾</span></label>
+          <label><input type="checkbox" value="pack-lip-balm"><span>護唇膏</span></label>
         </div>
       </section>
       <section class="packing-card packing-card-checked" aria-labelledby="packing-checked">
@@ -437,6 +226,8 @@
           <label><input type="checkbox" value="pack-wash-supplies"><span>盥洗用品</span></label>
           <label><input type="checkbox" value="pack-towel"><span>毛巾</span></label>
           <label><input type="checkbox" value="pack-bath-towel"><span>浴巾</span></label>
+          <label><input type="checkbox" value="pack-moisturizer"><span><strong class="packing-highlight">保濕</strong></span></label>
+          <label><input type="checkbox" value="pack-heattech"><span><strong class="packing-highlight">發熱衣</strong></span></label>
         </div>
       </section>
     </section>
@@ -449,11 +240,11 @@
       <p>家庭房：敏、凡、枝、佳</p>
       <p>雙人房：菲、婕</p>
       <div id="osaka-gallery" class="hotel-gallery" aria-label="大阪住宿照片">
-        <button type="button" class="hotel-photo" aria-label="放大YUMERA Hotel 飯店外觀"><img src="./codex-clipboard-859f8ddb-bf12-43e1-a5b9-a5cb826e82b9.png" alt="YUMERA Hotel 飯店外觀" loading="lazy" width="600" height="600"></button>
-        <button type="button" class="hotel-photo" aria-label="放大YUMERA Hotel 客廳"><img src="./codex-clipboard-f0f12810-1009-46bf-9220-b2ac7ddceb19.png" alt="YUMERA Hotel 客廳" loading="lazy" width="600" height="600"></button>
-        <button type="button" class="hotel-photo" aria-label="放大YUMERA Hotel 雙床房"><img src="./codex-clipboard-fab72545-6eee-406d-b048-2fff2cdc91ff.png" alt="YUMERA Hotel 雙床房" loading="lazy" width="600" height="600"></button>
-        <button type="button" class="hotel-photo" aria-label="放大YUMERA Hotel 廁所"><img src="./codex-clipboard-e8af9a0e-314c-496b-a6a3-a54550f90c32.png" alt="YUMERA Hotel 廁所" loading="lazy" width="600" height="600"></button>
-        <button type="button" class="hotel-photo" aria-label="放大YUMERA Hotel 淋浴與洗手台"><img src="./codex-clipboard-2107a59e-adde-4710-a3ec-6248c5c7e33f.png" alt="YUMERA Hotel 淋浴與洗手台" loading="lazy" width="600" height="600"></button>
+        <button type="button" class="hotel-photo" aria-label="放大YUMERA Hotel 飯店外觀"><img src="./assets/stay-osaka-1.png" alt="YUMERA Hotel 飯店外觀" loading="lazy" width="600" height="600"></button>
+        <button type="button" class="hotel-photo" aria-label="放大YUMERA Hotel 客廳"><img src="./assets/stay-osaka-2.png" alt="YUMERA Hotel 客廳" loading="lazy" width="600" height="600"></button>
+        <button type="button" class="hotel-photo" aria-label="放大YUMERA Hotel 雙床房"><img src="./assets/stay-osaka-3.png" alt="YUMERA Hotel 雙床房" loading="lazy" width="600" height="600"></button>
+        <button type="button" class="hotel-photo" aria-label="放大YUMERA Hotel 廁所"><img src="./assets/stay-osaka-4.png" alt="YUMERA Hotel 廁所" loading="lazy" width="600" height="600"></button>
+        <button type="button" class="hotel-photo" aria-label="放大YUMERA Hotel 淋浴與洗手台"><img src="./assets/stay-osaka-5.png" alt="YUMERA Hotel 淋浴與洗手台" loading="lazy" width="600" height="600"></button>
       </div>
       <div class="gallery-controls"><button type="button" data-gallery-step="-1" aria-controls="osaka-gallery" aria-label="上一張照片">←</button><span class="gallery-count" aria-live="polite"></span><button type="button" data-gallery-step="1" aria-controls="osaka-gallery" aria-label="下一張照片">→</button></div>
     </article>
@@ -464,87 +255,17 @@
       <p>24小時櫃台、投幣式洗衣機、<strong style="font-weight:600">免費麵包&amp;杯麵、17~19點提供免費清酒&amp;果汁</strong></p>
       <p>雙人房1：敏、凡、枝(加床)<br>雙人房2：婕、菲</p>
       <div id="kyoto-gallery" class="hotel-gallery" aria-label="京都住宿照片">
-        <button type="button" class="hotel-photo" aria-label="放大KIORI Collection Shinmachi 飯店外觀"><img src="./codex-clipboard-2a9e6f65-83d7-4afd-ad25-40ad3d38b4f5.png" alt="KIORI Collection Shinmachi 飯店外觀" loading="lazy" width="600" height="600"></button>
-        <button type="button" class="hotel-photo" aria-label="放大KIORI Collection Shinmachi 雙床房"><img src="./codex-clipboard-24d48419-4ee2-4958-bf8c-6cbd956a2975.png" alt="KIORI Collection Shinmachi 雙床房" loading="lazy" width="600" height="600"></button>
-        <button type="button" class="hotel-photo" aria-label="放大KIORI Collection Shinmachi 客房休憩區"><img src="./codex-clipboard-fa2def3b-bf79-4ea1-aa3f-91375851bbed.png" alt="KIORI Collection Shinmachi 客房休憩區" loading="lazy" width="600" height="600"></button>
-        <button type="button" class="hotel-photo" aria-label="放大KIORI Collection Shinmachi 浴室"><img src="./codex-clipboard-965eede9-75d7-4dcc-9076-020a7f4c1a21.png" alt="KIORI Collection Shinmachi 浴室" loading="lazy" width="600" height="600"></button>
-        <button type="button" class="hotel-photo" aria-label="放大KIORI Collection Shinmachi 免費餐飲區"><img src="./codex-clipboard-a965036a-1d54-469b-bddd-6a202608ebec.png" alt="KIORI Collection Shinmachi 免費餐飲區" loading="lazy" width="600" height="600"></button>
-        <button type="button" class="hotel-photo" aria-label="放大KIORI Collection Shinmachi 洗衣房"><img src="./codex-clipboard-cdbab22e-a8e7-4b17-87eb-40d1f5946abc.png" alt="KIORI Collection Shinmachi 洗衣房" loading="lazy" width="600" height="600"></button>
+        <button type="button" class="hotel-photo" aria-label="放大KIORI Collection Shinmachi 飯店外觀"><img src="./assets/stay-kyoto-1.png" alt="KIORI Collection Shinmachi 飯店外觀" loading="lazy" width="600" height="600"></button>
+        <button type="button" class="hotel-photo" aria-label="放大KIORI Collection Shinmachi 雙床房"><img src="./assets/stay-kyoto-2.png" alt="KIORI Collection Shinmachi 雙床房" loading="lazy" width="600" height="600"></button>
+        <button type="button" class="hotel-photo" aria-label="放大KIORI Collection Shinmachi 客房休憩區"><img src="./assets/stay-kyoto-3.png" alt="KIORI Collection Shinmachi 客房休憩區" loading="lazy" width="600" height="600"></button>
+        <button type="button" class="hotel-photo" aria-label="放大KIORI Collection Shinmachi 浴室"><img src="./assets/stay-kyoto-4.png" alt="KIORI Collection Shinmachi 浴室" loading="lazy" width="600" height="600"></button>
+        <button type="button" class="hotel-photo" aria-label="放大KIORI Collection Shinmachi 免費餐飲區"><img src="./assets/stay-kyoto-5.png" alt="KIORI Collection Shinmachi 免費餐飲區" loading="lazy" width="600" height="600"></button>
+        <button type="button" class="hotel-photo" aria-label="放大KIORI Collection Shinmachi 洗衣房"><img src="./assets/stay-kyoto-6.png" alt="KIORI Collection Shinmachi 洗衣房" loading="lazy" width="600" height="600"></button>
       </div>
       <div class="gallery-controls"><button type="button" data-gallery-step="-1" aria-controls="kyoto-gallery" aria-label="上一張照片">←</button><span class="gallery-count" aria-live="polite"></span><button type="button" data-gallery-step="1" aria-controls="kyoto-gallery" aria-label="下一張照片">→</button></div>
     </article>
   </section>
   <section id="trips"><div class="section-head"><h2>行程總覽</h2><span class="folio">03 / DAYS</span></div><div id="trip-list"><p>12/5 至 12/12，共八天。每日安排待補。</p></div></section>
 </main><footer><span>GOGO KANSAI ！</span><a href="./">← 回首頁</a></footer>
-<script>
-  const menu = document.querySelector('.menu');
-  document.addEventListener('click', event => { if (!menu.contains(event.target)) menu.open = false; });
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
-  });
-</script>
 <dialog class="photo-dialog" aria-label="照片放大預覽"><div class="photo-preview"><img alt=""><button type="button" class="photo-close" aria-label="關閉照片預覽">×</button></div></dialog>
-<script>
-  const prepareButtons = document.querySelectorAll('.prepare-grid button');
-  for (const button of prepareButtons) {
-    button.addEventListener('click', () => {
-      for (const option of prepareButtons) {
-        const selected = option === button;
-        option.setAttribute('aria-pressed', String(selected));
-        document.getElementById(option.getAttribute('aria-controls')).hidden = !selected;
-      }
-    });
-  }
-
-  const entryStepLink = document.querySelector('#prepare-entry a[href="#entry-step-four"]');
-  entryStepLink.addEventListener('click', event => {
-    event.preventDefault();
-    const step = document.getElementById('entry-step-four');
-    step.focus({ preventScroll:true });
-    step.scrollIntoView({ block:'start' });
-  });
-
-  const photoDialog = document.querySelector('.photo-dialog');
-  const previewImage = photoDialog.querySelector('img');
-  function initializePhotoGalleries(root = document) {
-  root.querySelectorAll('.hotel-gallery').forEach(gallery => {
-  const galleryButtons = gallery.parentElement.querySelectorAll('[data-gallery-step]');
-  const galleryCount = gallery.parentElement.querySelector('.gallery-count');
-  const galleryStep = () => gallery.querySelector('.hotel-photo').getBoundingClientRect().width + 10;
-  function updateGallery() {
-    if (!gallery.clientWidth) return;
-    const start = Math.round(gallery.scrollLeft / galleryStep());
-    const visible = Math.min(gallery.children.length, gallery.closest('.photo-carousel') || matchMedia('(max-width:600px)').matches ? 1 : 3);
-    galleryCount.textContent = (start + 1) + (visible > 1 ? '–' + Math.min(start + visible, gallery.children.length) : '') + ' / ' + gallery.children.length;
-    galleryButtons[0].disabled = gallery.scrollLeft < 2;
-    galleryButtons[1].disabled = gallery.scrollLeft >= gallery.scrollWidth - gallery.clientWidth - 2;
-  }
-  galleryButtons.forEach(button => button.addEventListener('click', () => {
-    gallery.scrollBy({ left:Number(button.dataset.galleryStep) * galleryStep(), behavior:matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth' });
-  }));
-  gallery.addEventListener('scroll', updateGallery, { passive:true });
-  const observer = new ResizeObserver(() => {
-    if (gallery.isConnected) updateGallery();
-    else observer.disconnect();
-  });
-  observer.observe(gallery);
-  gallery.querySelectorAll('.hotel-photo').forEach(button => button.addEventListener('click', () => {
-    const photo = button.querySelector('img');
-    previewImage.src = photo.src;
-    previewImage.alt = photo.alt;
-    photoDialog.showModal();
-  }));
-  updateGallery();
-  });
-  }
-  initializePhotoGalleries();
-  photoDialog.querySelector('.photo-close').addEventListener('click', () => photoDialog.close());
-  photoDialog.addEventListener('click', event => { if (event.target === photoDialog) photoDialog.close(); });
-</script>
 </body></html>
-
-
-
-
-
-

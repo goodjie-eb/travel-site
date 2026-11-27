@@ -26,7 +26,10 @@ jobs:
       - name: Check site files
         run: |
           test -s site/index.html
-          node --check site/trips.js
+          test -s site/styles.css
+          for f in site/*.js site/days/*.js; do
+            node --check "$f"
+          done
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload website only

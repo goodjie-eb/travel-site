@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <g id="gate">
+      <path d="M-58 4Q0 12 58 4L55 11Q0 18 -55 11Z" fill="#25282a"/>
+      <path d="M-54 12Q0 19 54 12L52 18Q0 24 -52 18Z M-40 18h8l-2 82h-10z M32 18h8l4 82H34z M-49 30h98v6h-98z" fill="#ee5837"/>
+    </g>
+  </defs>
+  <rect width="200" height="100" fill="#2f594a"/>
+  <circle cx="157" cy="19" r="16" fill="#ffc466"/>
+  <path d="M0 65Q28 18 59 50T135 46T200 44V100H0Z" fill="#183e34"/>
+  <path d="M93 66h14l58 34H35Z" fill="#edbc80"/>
+  <use href="#gate" transform="translate(100 55) scale(0.25)"/>
+  <use href="#gate" transform="translate(100 42.76) scale(0.43)"/>
+  <use href="#gate" transform="translate(100 25.76) scale(0.68)"/>
+  <use href="#gate" transform="translate(100 4) scale(1)"/>
+</svg>
