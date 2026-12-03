@@ -242,7 +242,7 @@ body:has(.schedule-dialog[open]) { overflow:hidden; }
 .tax-flow-label { margin:14px 0 8px; color:#595348; font-size:13px; font-weight:600; }
 .tax-flow { list-style:none; margin:0; padding:0; display:grid; gap:6px; }
 .tax-flow-step { display:grid; grid-template-columns:22px minmax(0,1fr); gap:8px; align-items:start; padding:9px 10px; border:2px solid var(--ink); border-radius:6px; background:#fff; box-shadow:2px 2px 0 var(--ink); font-size:14px; line-height:1.45; }
-.tax-flow-step strong { display:block; }
+.tax-flow-step > div > strong { display:block; }
 .tax-flow-step div > span { display:block; color:#595348; font-size:12px; }
 .tax-flow-step-warn { background:#fff3ca; }
 .tax-flow-step-done { background:#e3f5ec; }
