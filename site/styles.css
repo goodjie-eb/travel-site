@@ -234,3 +234,40 @@ body:has(.schedule-dialog[open]) { overflow:hidden; }
 .trip-timeline strong,.trip-reminders .reminder-highlight,.packing-highlight { padding:0 .12em; background:linear-gradient(transparent 45%,var(--marker-color,#ffc324) 45%,var(--marker-color,#ffc324) 92%,transparent 92%); box-decoration-break:clone; -webkit-box-decoration-break:clone; }
 .trip-reminders .reminder-highlight { --marker-color:#ef498c; }
 @media(max-width:420px) { .trip-timeline li { grid-template-columns:50px minmax(0,1fr); gap:40px; } .trip-timeline li::before { left:64px; } .trip-timeline li::after { left:58.5px; } }
+
+#prepare-tax { margin-top:16px; }
+#prepare-tax[hidden] { display:none; }
+.tax-summary p { margin:6px 0; }
+.tax-emphasis { color:#12618f; font-weight:600; }
+.tax-flow-label { margin:14px 0 8px; color:#595348; font-size:13px; font-weight:600; }
+.tax-flow { list-style:none; margin:0; padding:0; display:grid; gap:6px; }
+.tax-flow-step { display:grid; grid-template-columns:22px minmax(0,1fr); gap:8px; align-items:start; padding:9px 10px; border:2px solid var(--ink); border-radius:6px; background:#fff; box-shadow:2px 2px 0 var(--ink); font-size:14px; line-height:1.45; }
+.tax-flow-step strong { display:block; }
+.tax-flow-step div > span { display:block; color:#595348; font-size:12px; }
+.tax-flow-step-warn { background:#fff3ca; }
+.tax-flow-step-done { background:#e3f5ec; }
+.tax-number-alert { background:#d92312; }
+.tax-flow-arrow { text-align:center; color:#137d53; font-weight:900; line-height:1; }
+.tax-lights { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:8px; font-size:13px; }
+.tax-light { padding:8px 10px; border-radius:4px; border:1.5px solid var(--line); }
+.tax-light p { margin:2px 0 0; }
+.tax-light-green { background:#e3f5ec; border-color:#137d53; }
+.tax-light-green strong { color:#12744d; }
+.tax-light-red { background:#fde8ef; border-color:#ef498c; }
+.tax-light-red strong { color:#b51f58; }
+@media(max-width:420px) { .tax-lights { grid-template-columns:1fr; } }
+.tax-warn-text { color:#b51f58; font-size:13px; font-weight:600; }
+.tax-note-box { margin-top:8px; padding:8px 10px; border-radius:4px; background:var(--paper); font-size:13px; }
+.tax-card-stores { border-top-color:#12618f; }
+.tax-filters { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
+.tax-filter-btn { min-height:44px; padding:6px 14px; border:2px solid var(--ink); border-radius:4px; background:#fff; color:var(--ink); font:600 14px/1.2 inherit; cursor:pointer; }
+.tax-filter-btn[aria-pressed="true"] { background:#ffc324; }
+.tax-table-wrap { overflow-x:auto; border:2px solid var(--ink); border-radius:4px; margin:10px 0; }
+.tax-table { width:100%; border-collapse:collapse; font-size:14px; line-height:1.45; }
+.tax-table th { padding:9px 10px; text-align:left; background:#fff3ca; border-bottom:2px solid var(--ink); font-weight:700; white-space:nowrap; }
+.tax-table td { padding:9px 10px; border-bottom:1px solid #dfdbd2; vertical-align:top; }
+.tax-table tr:last-child td { border-bottom:0; }
+.tax-table small { display:block; color:#595348; font-size:12px; }
+.tax-fee-zero { color:#12744d; }
+.tax-fee-high { color:#b51f58; }
+.tax-table small.tax-fee-high { color:#b51f58; }

@@ -23,6 +23,20 @@ entryStepLink.addEventListener('click', event => {
   step.scrollIntoView({ block: 'start' });
 });
 
+const taxFilterButtons = document.querySelectorAll('.tax-filter-btn');
+const taxStoreRows = document.querySelectorAll('#tax-store-table tbody tr');
+for (const button of taxFilterButtons) {
+  button.addEventListener('click', () => {
+    const mode = button.dataset.taxFilter;
+    for (const option of taxFilterButtons) {
+      option.setAttribute('aria-pressed', String(option === button));
+    }
+    for (const row of taxStoreRows) {
+      row.hidden = mode === 'zero' && row.dataset.zero !== 'yes';
+    }
+  });
+}
+
 const photoDialog = document.querySelector('.photo-dialog');
 const previewImage = photoDialog.querySelector('img');
 function initializePhotoGalleries(root = document) {
