@@ -38,6 +38,32 @@
         { src: './assets/1209-itohkyuemon-2.jpg', alt: '伊藤久右衛門茶房的抹茶蕎麥麵與聖代套餐' },
         { src: './assets/1209-itohkyuemon-3.jpg', alt: '伊藤久右衛門的宇治抹茶咖哩飯與甜點' }
       ] }
-    ] }
+    ] },
+    { time: '12:20', highlight: '搭車 前往奈良', notes: [
+      {
+        icon: '🚈', line: '搭 ', badge: '奈良線', badgeColor: 'brown',
+        details: ['JR宇治→ JR奈良', '12:26→ 13:10', '12:56→ 13:40', { bold: '車費約 ¥510' }]
+      },
+      {
+        icon: '🚌', line: '搭 公車 到 縣廳東站',
+        details: ['(Kenchoazuma)', { bold: '車費約 ¥250' }]
+      },
+      { icon: '🚶', line: '步行約5分鐘 到春日大社' }
+    ] },
+    { time: '13:50', highlight: '春日大社', photoMode: 'overlay', photos: [
+      { src: './assets/1209-kasuga-1.jpg', alt: '春日大社朱紅色南門與吊燈籠' },
+      { src: './assets/1209-kasuga-2.jpg', alt: '春日大社可愛的白鹿造型神籤' }
+    ] },
+    { time: '15:20', highlight: '移動至 近鐵奈良站' },
+    { time: '16:00', highlight: '搭觀光巴士(第4班) 上若草山', photoMode: 'overlay', photos: [
+      { src: './assets/1209-bus-1.jpg', alt: '奈良定期觀光巴士外觀' },
+      { src: './assets/1209-bus-2.jpg', alt: '若草山頂觀光巴士每日四班時刻表' }
+    ] },
+    { time: '16:35', highlight: '若草山 山頂', notes: ['停留45分鐘'], photoMode: 'overlay', photos: [
+      { src: './assets/1209-wakakusa-1.jpg', alt: '從若草山山頂眺望奈良市景' },
+      { src: './assets/1209-wakakusa-2.jpg', alt: '若草山山頂草地上休息的鹿群' },
+      { src: './assets/1209-wakakusa-3.jpg', alt: '若草山山坡上的小鹿與奈良遠景' }
+    ] },
+    { time: '17:20', highlight: '搭原車下山', notes: ['17:45 抵近鐵奈良站', '17:50 抵 JR奈良站'] }
   ]
 });
